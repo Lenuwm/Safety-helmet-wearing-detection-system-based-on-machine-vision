@@ -1,0 +1,12 @@
+{
+  "app_name": "基于深度学习的安全防护用品识别与检测系统",
+  "version": "v1.0.0",
+  "last_model_path": "",
+  "last_classes_path": "",
+  "output_dir": "output",
+  "save_result": true,
+  "confidence": 0.25,
+  "iou": 0.45,
+  "img_size": 640,
+  "theme": "light"
+}
